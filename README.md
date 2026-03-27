@@ -134,7 +134,7 @@ Create a vector search index named `edureach_vector_index` on the `knowledge_doc
 
 ## Author
 
-**Bhanuri Pranathi**
+**KAVVAM ARUNKUMAR REDDY**
 
 ## License
 
